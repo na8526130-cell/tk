@@ -1,0 +1,6 @@
+{
+  "name": "海馬tube",
+  "description": "海馬tube",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
